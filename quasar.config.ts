@@ -84,6 +84,13 @@ export default defineConfig((ctx) => {
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#devserver
     devServer: {
       // https: true,
+      port: 2101,
+      proxy: {
+        '/api': {
+          target: 'https://er-dashboard-ems-backend.vercel.app',
+          changeOrigin: true,
+        },
+      },
       open: true // opens browser window automatically
     },
 

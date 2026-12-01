@@ -2,7 +2,7 @@
   "name": "frontend",
   "version": "0.0.1",
   "description": "A Quasar Project",
-  "productName": "Quasar App",
+  "productName": "EMS Dashboard",
   "author": "suwarakk <suwarasongthongkk@gmail.com>",
   "type": "module",
   "private": true,
@@ -15,23 +15,25 @@
     "postinstall": "quasar prepare --silent"
   },
   "dependencies": {
-    "vue-i18n": "^11.3.0",
-    "pinia": "^3.0.1",
     "@quasar/extras": "^2.0.0",
+    "axios": "^1.21.1",
+    "chart.js": "^4.6.2",
+    "pinia": "^3.0.1",
     "quasar": "^2.20.0",
     "vue": "^3.5.22",
+    "vue-i18n": "^11.3.0",
     "vue-router": "^5.0.6"
   },
   "devDependencies": {
+    "@intlify/unplugin-vue-i18n": "^11.0.0",
+    "@quasar/app-vite": "^3.0.0-rc.3",
+    "@types/node": "^22.19.11",
+    "autoprefixer": "^10.4.27",
     "oxfmt": "^0.x",
     "oxlint": "^1.x",
     "oxlint-tsgolint": "^0.x",
-    "vue-tsc": "^3.3.3",
-    "@types/node": "^22.19.11",
-    "@intlify/unplugin-vue-i18n": "^11.0.0",
-    "@quasar/app-vite": "^3.0.0-rc.3",
-    "autoprefixer": "^10.4.27",
-    "typescript": "^6.0.0"
+    "typescript": "^6.0.0",
+    "vue-tsc": "^3.3.3"
   },
   "keywords": [
     "quasar",
